@@ -1,0 +1,57 @@
+Python 3.13.2 (tags/v3.13.2:4f8bb39, Feb  4 2025, 15:23:48) [MSC v.1942 64 bit (AMD64)] on win32
+Type "help", "copyright", "credits" or "license()" for more information.
+
+===== RESTART: C:/Users/HP/AppData/Local/Programs/Python/Python313/task1.py ====
+
+Select operation:
+1. Add (+)
+2. Subtract (-)
+3. Multiply (*)
+4. Divide (/)
+5. Exit
+Enter your choice (1/2/3/4/5): 1
+Enter first number: 10
+Enter second number: 20
+Result: 30.0
+
+Select operation:
+1. Add (+)
+2. Subtract (-)
+3. Multiply (*)
+4. Divide (/)
+5. Exit
+Enter your choice (1/2/3/4/5): 2
+Enter first number: 10
+Enter second number: 32
+Result: -22.0
+
+Select operation:
+1. Add (+)
+2. Subtract (-)
+3. Multiply (*)
+4. Divide (/)
+5. Exit
+Enter your choice (1/2/3/4/5): 3
+Enter first number: 2
+Enter second number: 4
+Result: 8.0
+
+Select operation:
+1. Add (+)
+2. Subtract (-)
+3. Multiply (*)
+4. Divide (/)
+5. Exit
+Enter your choice (1/2/3/4/5): 4
+Enter first number: 2
+Enter second number: 9
+Result: 0.2222222222222222
+
+Select operation:
+1. Add (+)
+2. Subtract (-)
+3. Multiply (*)
+4. Divide (/)
+5. Exit
+Enter your choice (1/2/3/4/5): 
+
